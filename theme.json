@@ -1,0 +1,18 @@
+{
+  "id": "zen-browser-consumption-flag",
+  "name": "Zen Consumption Flag",
+  "description": "A CPU and memory traffic light in Zen's sidebar. Hover for the busiest tabs, click for about:processes.",
+  "author": "pablofmorales",
+  "version": "1.0.0",
+  "homepage": "https://github.com/pablofmorales/zen-browser-consumption-flag",
+  "readme": "https://raw.githubusercontent.com/pablofmorales/zen-browser-consumption-flag/main/README.md",
+  "supportsUnload": true,
+  "scripts": {
+    "flag.uc.js": {
+      "name": "Consumption Flag",
+      "include": ["chrome://browser/content/browser.xhtml"]
+    }
+  },
+  "tags": ["tabs", "performance"],
+  "fork": ["zen"]
+}
